@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:19:47.806Z",
+  "updated_at": "2026-12-01T00:37:37.386Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
@@ -11,24 +11,24 @@
       "mid": 26.9945
     },
     "EUR": {
-      "bid": 29.3269,
-      "ask": 29.4739,
-      "mid": 29.4004
+      "bid": 29.2762,
+      "ask": 29.423,
+      "mid": 29.3496
     },
     "GTQ": {
-      "bid": 3.5062,
-      "ask": 3.5238,
-      "mid": 3.515
+      "bid": 3.5101,
+      "ask": 3.5277,
+      "mid": 3.5189
     },
     "NIO": {
-      "bid": 0.7286,
-      "ask": 0.7323,
-      "mid": 0.7305
+      "bid": 0.7288,
+      "ask": 0.7324,
+      "mid": 0.7306
     },
     "MXN": {
-      "bid": 1.3657,
-      "ask": 1.3725,
-      "mid": 1.3691
+      "bid": 1.3652,
+      "ask": 1.3721,
+      "mid": 1.3686
     },
     "CRC": {
       "bid": 0.0604,
@@ -49,8 +49,8 @@
     },
     "ficohsa": {
       "nombre": "Ficohsa",
-      "bid": 26.9235,
-      "ask": 27.0581
+      "bid": 26.9272,
+      "ask": 27.0618
     },
     "occidente": {
       "nombre": "Banco de Occidente",
@@ -65,10 +65,10 @@
   },
   "_legacy_rates_for_compat": {
     "USD": 26.9945,
-    "EUR": 29.4004,
-    "GTQ": 3.515,
-    "NIO": 0.7305,
-    "MXN": 1.3691,
+    "EUR": 29.3496,
+    "GTQ": 3.5189,
+    "NIO": 0.7306,
+    "MXN": 1.3686,
     "CRC": 0.0606,
     "PAB": 26.9945
   }
