@@ -1,75 +1,75 @@
 {
-  "updated_at": "2026-12-02T09:44:02.852Z",
+  "updated_at": "2026-12-03T14:06:12.588Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
   "source": "Bancos de Honduras (USD) + https://open.er-api.com/v6/latest/USD",
   "rates": {
     "USD": {
-      "bid": 26.9166,
-      "ask": 27.0511,
-      "mid": 26.9839
+      "bid": 26.9087,
+      "ask": 27.0432,
+      "mid": 26.9759
     },
     "EUR": {
-      "bid": 29.2039,
-      "ask": 29.3503,
-      "mid": 29.2771
+      "bid": 29.1163,
+      "ask": 29.2623,
+      "mid": 29.1893
     },
     "GTQ": {
-      "bid": 3.5079,
-      "ask": 3.5255,
-      "mid": 3.5167
+      "bid": 3.51,
+      "ask": 3.5276,
+      "mid": 3.5188
     },
     "NIO": {
-      "bid": 0.7288,
-      "ask": 0.7325,
-      "mid": 0.7307
+      "bid": 0.7286,
+      "ask": 0.7323,
+      "mid": 0.7305
     },
     "MXN": {
-      "bid": 1.3667,
-      "ask": 1.3735,
-      "mid": 1.3701
+      "bid": 1.3715,
+      "ask": 1.3784,
+      "mid": 1.3749
     },
     "CRC": {
-      "bid": 0.0605,
-      "ask": 0.0608,
-      "mid": 0.0606
+      "bid": 0.0606,
+      "ask": 0.0609,
+      "mid": 0.0607
     },
     "PAB": {
-      "bid": 26.9166,
-      "ask": 27.0511,
-      "mid": 26.9839
+      "bid": 26.9087,
+      "ask": 27.0432,
+      "mid": 26.9759
     }
   },
   "bancos": {
     "promerica": {
       "nombre": "Promerica",
-      "bid": 26.9237,
-      "ask": 27.0583
+      "bid": 26.9087,
+      "ask": 27.0432
     },
     "ficohsa": {
       "nombre": "Ficohsa",
-      "bid": 26.9237,
-      "ask": 27.0583
+      "bid": 26.9095,
+      "ask": 27.044
     },
     "occidente": {
       "nombre": "Banco de Occidente",
-      "bid": 26.9095,
-      "ask": 27.044
+      "bid": 26.9087,
+      "ask": 27.0432
     },
     "atlantida": {
       "nombre": "Banco Atlántida",
-      "bid": 26.9095,
-      "ask": 27.044
+      "bid": 26.9087,
+      "ask": 27.0432
     }
   },
   "_legacy_rates_for_compat": {
-    "USD": 26.9839,
-    "EUR": 29.2771,
-    "GTQ": 3.5167,
-    "NIO": 0.7307,
-    "MXN": 1.3701,
-    "CRC": 0.0606,
-    "PAB": 26.9839
+    "USD": 26.9759,
+    "EUR": 29.1893,
+    "GTQ": 3.5188,
+    "NIO": 0.7305,
+    "MXN": 1.3749,
+    "CRC": 0.0607,
+    "PAB": 26.9759
   }
 }
