@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:10:03.771Z",
+  "updated_at": "2026-12-08T00:57:10.761Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
@@ -11,28 +11,28 @@
       "mid": 26.9817
     },
     "EUR": {
-      "bid": 29.0088,
-      "ask": 29.1542,
-      "mid": 29.0815
+      "bid": 29.0963,
+      "ask": 29.2421,
+      "mid": 29.1692
     },
     "GTQ": {
-      "bid": 3.5001,
-      "ask": 3.5177,
-      "mid": 3.5089
+      "bid": 3.5026,
+      "ask": 3.5202,
+      "mid": 3.5114
     },
     "NIO": {
-      "bid": 0.7279,
-      "ask": 0.7316,
-      "mid": 0.7298
+      "bid": 0.7286,
+      "ask": 0.7322,
+      "mid": 0.7304
     },
     "MXN": {
-      "bid": 1.3563,
-      "ask": 1.3631,
-      "mid": 1.3597
+      "bid": 1.351,
+      "ask": 1.3577,
+      "mid": 1.3543
     },
     "CRC": {
-      "bid": 0.0604,
-      "ask": 0.0607,
+      "bid": 0.0605,
+      "ask": 0.0608,
       "mid": 0.0606
     },
     "PAB": {
@@ -65,10 +65,10 @@
   },
   "_legacy_rates_for_compat": {
     "USD": 26.9817,
-    "EUR": 29.0815,
-    "GTQ": 3.5089,
-    "NIO": 0.7298,
-    "MXN": 1.3597,
+    "EUR": 29.1692,
+    "GTQ": 3.5114,
+    "NIO": 0.7304,
+    "MXN": 1.3543,
     "CRC": 0.0606,
     "PAB": 26.9817
   }
