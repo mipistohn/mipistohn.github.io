@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-12T04:45:08.916Z",
+  "updated_at": "2026-12-13T03:31:09.287Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
   "source": "Bancos de Honduras (USD) + https://open.er-api.com/v6/latest/USD",
   "rates": {
     "USD": {
-      "bid": 26.8891,
-      "ask": 27.0235,
-      "mid": 26.9563
+      "bid": 26.8902,
+      "ask": 27.0247,
+      "mid": 26.9575
     },
     "EUR": {
-      "bid": 29.0855,
-      "ask": 29.2313,
-      "mid": 29.1584
+      "bid": 29.0883,
+      "ask": 29.2341,
+      "mid": 29.1612
     },
     "GTQ": {
       "bid": 3.5045,
-      "ask": 3.522,
+      "ask": 3.5221,
       "mid": 3.5133
     },
     "NIO": {
@@ -26,9 +26,9 @@
       "mid": 0.7308
     },
     "MXN": {
-      "bid": 1.3553,
-      "ask": 1.3621,
-      "mid": 1.3587
+      "bid": 1.3573,
+      "ask": 1.3641,
+      "mid": 1.3607
     },
     "CRC": {
       "bid": 0.0605,
@@ -36,40 +36,40 @@
       "mid": 0.0607
     },
     "PAB": {
-      "bid": 26.8891,
-      "ask": 27.0235,
-      "mid": 26.9563
+      "bid": 26.8902,
+      "ask": 27.0247,
+      "mid": 26.9575
     }
   },
   "bancos": {
     "promerica": {
       "nombre": "Promerica",
-      "bid": 26.8891,
-      "ask": 27.0235
+      "bid": 26.8902,
+      "ask": 27.0247
     },
     "ficohsa": {
       "nombre": "Ficohsa",
-      "bid": 26.8891,
-      "ask": 27.0235
+      "bid": 26.8902,
+      "ask": 27.0247
     },
     "occidente": {
       "nombre": "Banco de Occidente",
-      "bid": 26.8891,
-      "ask": 27.0235
+      "bid": 26.8902,
+      "ask": 27.0247
     },
     "atlantida": {
       "nombre": "Banco Atlántida",
-      "bid": 26.8891,
-      "ask": 27.0235
+      "bid": 26.8902,
+      "ask": 27.0247
     }
   },
   "_legacy_rates_for_compat": {
-    "USD": 26.9563,
-    "EUR": 29.1584,
+    "USD": 26.9575,
+    "EUR": 29.1612,
     "GTQ": 3.5133,
     "NIO": 0.7308,
-    "MXN": 1.3587,
+    "MXN": 1.3607,
     "CRC": 0.0607,
-    "PAB": 26.9563
+    "PAB": 26.9575
   }
 }
