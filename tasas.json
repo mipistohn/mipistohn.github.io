@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:30:29.179Z",
+  "updated_at": "2026-12-21T00:01:30.027Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
