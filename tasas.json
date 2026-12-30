@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T01:43:45.053Z",
+  "updated_at": "2026-12-30T18:51:22.188Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
   "source": "Bancos de Honduras (USD) + https://open.er-api.com/v6/latest/USD",
   "rates": {
     "USD": {
-      "bid": 26.8346,
-      "ask": 26.9688,
-      "mid": 26.9017
+      "bid": 26.8305,
+      "ask": 26.9647,
+      "mid": 26.8976
     },
     "EUR": {
       "bid": 28.5385,
@@ -36,40 +36,40 @@
       "mid": 0.0606
     },
     "PAB": {
-      "bid": 26.8346,
-      "ask": 26.9688,
-      "mid": 26.9017
+      "bid": 26.8305,
+      "ask": 26.9647,
+      "mid": 26.8976
     }
   },
   "bancos": {
     "promerica": {
       "nombre": "Promerica",
-      "bid": 26.8346,
-      "ask": 26.9688
+      "bid": 26.8305,
+      "ask": 26.9647
     },
     "ficohsa": {
       "nombre": "Ficohsa",
-      "bid": 26.8346,
-      "ask": 26.9688
+      "bid": 26.8305,
+      "ask": 26.9647
     },
     "occidente": {
       "nombre": "Banco de Occidente",
-      "bid": 26.8346,
-      "ask": 26.9688
+      "bid": 26.8305,
+      "ask": 26.9647
     },
     "atlantida": {
       "nombre": "Banco Atlántida",
-      "bid": 26.8346,
-      "ask": 26.9688
+      "bid": 26.8305,
+      "ask": 26.9647
     }
   },
   "_legacy_rates_for_compat": {
-    "USD": 26.9017,
+    "USD": 26.8976,
     "EUR": 28.61,
     "GTQ": 3.5034,
     "NIO": 0.7293,
     "MXN": 1.3499,
     "CRC": 0.0606,
-    "PAB": 26.9017
+    "PAB": 26.8976
   }
 }
