@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:44:27.630Z",
+  "updated_at": "2027-01-01T19:13:18.666Z",
   "base": "HNL",
   "format_version": 2,
   "note": "format_version 2: cada moneda tiene { bid, ask, mid }. bid=tasa compra del banco (cuando TÚ vendes esa moneda), ask=tasa venta (cuando TÚ compras). USD es la mediana de los bancos de \"bancos\" (o el BCH si ninguno responde); el resto deriva de la referencia internacional con spread 0.5%.",
@@ -44,11 +44,6 @@
   "bancos": {
     "promerica": {
       "nombre": "Promerica",
-      "bid": 26.8352,
-      "ask": 26.9694
-    },
-    "ficohsa": {
-      "nombre": "Ficohsa",
       "bid": 26.8352,
       "ask": 26.9694
     },
